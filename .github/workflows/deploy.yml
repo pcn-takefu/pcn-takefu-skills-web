@@ -1,4 +1,4 @@
-# develop に push されたら、web/ 以下の公開ファイルを VPS へ rsync（SSH鍵）でアップロードする。
+# main に push されたら、web/ 以下の公開ファイルを VPS へ rsync（SSH鍵）でアップロードする。
 # 必要な Secrets（リポジトリの Settings → Secrets and variables → Actions）:
 #   VPS_HOST         接続先ホスト名（例: example.com）
 #   VPS_USER         SSHユーザー名
@@ -10,7 +10,7 @@ name: Deploy
 
 on:
   push:
-    branches: [develop]
+    branches: [main]
     paths:
       - 'web/**'
       - '.github/workflows/deploy.yml'
