@@ -1,0 +1,71 @@
+# develop に push されたら、web/ 以下の公開ファイルを VPS へ rsync（SSH鍵）でアップロードする。
+# 必要な Secrets（リポジトリの Settings → Secrets and variables → Actions）:
+#   VPS_HOST         接続先ホスト名（例: example.com）
+#   VPS_USER         SSHユーザー名
+#   VPS_PORT         SSHポート（任意。省略時 22）
+#   VPS_SSH_KEY      秘密鍵（-----BEGIN ... から END ...----- まで全文）
+#   VPS_KNOWN_HOSTS  ssh-keyscan -p <port> <host> の出力（なりすまし防止のため必須）
+#   VPS_PATH         アップロード先ディレクトリの絶対パス（例: /var/www/html/skills）
+name: Deploy
+
+on:
+  push:
+    branches: [develop]
+    paths:
+      - 'web/**'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: SSH を準備
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          if [ -z "$SSH_KEY" ] || [ -z "$KNOWN_HOSTS" ]; then
+            echo "::error::VPS_SSH_KEY と VPS_KNOWN_HOSTS を Secrets に設定してください"; exit 1
+          fi
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+
+      - name: アップロード
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+          USER: ${{ secrets.VPS_USER }}
+          PORT: ${{ secrets.VPS_PORT }}
+          DEST: ${{ secrets.VPS_PATH }}
+        run: |
+          PORT="${PORT:-22}"
+          if [ -z "$HOST" ] || [ -z "$USER" ] || [ -z "$DEST" ]; then
+            echo "::error::VPS_HOST・VPS_USER・VPS_PATH を Secrets に設定してください"; exit 1
+          fi
+          # 設定ミスでルート直下などに書き込まないよう、絶対パスかつ浅すぎないパスに限る
+          case "$DEST" in
+            /*/*) ;;
+            *) echo "::error::VPS_PATH は /var/www/html/skills のような絶対パスにしてください"; exit 1 ;;
+          esac
+          DEST="${DEST%/}"
+          SSH="ssh -i ~/.ssh/deploy_key -p $PORT -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes"
+          $SSH "$USER@$HOST" "mkdir -p '$DEST'"
+          # 既存ファイルは削除しない（上書きと追加のみ）。所有者でないディレクトリの時刻は変更できないため省略
+          rsync -rtvz --omit-dir-times --chmod=D755,F644 --exclude='.DS_Store' \
+            -e "$SSH" web/ "$USER@$HOST:$DEST/"
+
+      - name: 後片付け
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
