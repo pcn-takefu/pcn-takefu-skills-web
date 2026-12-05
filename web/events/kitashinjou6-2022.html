@@ -85,8 +85,8 @@
                     <ul>
                         <li onclick="startScroll('1st')"><a href="#">はじめての<ruby><rb>プログラミング</rb><rt>ぷろぐらみんぐ</rt></ruby></a></li>
                         <li onclick="startScroll('2nd')"><a href="#"><ruby><rb>ロボット</rb><rt>ろぼっと</rt></ruby><ruby><rb>プログラミング</rb><rt>ぷろぐらみんぐ</rt></ruby></a></li>
-                        <!-- <li onclick="startScroll('003')"><a href="#">【2nd】？　？　？　？　　　　　<ruby><rb></rb><rt></rt></ruby></a></li>
-                        <li onclick="startScroll('004')"><a href="#">【4th】？　？　？　？　　　　　<ruby><rb></rb><rt></rt></ruby></a></li> -->
+                        <li onclick="startScroll('3rd')"><a href="#"><ruby><rb>ドローンプログラミング</rb><rt>どろーんぷろぐらみんぐ</rt></ruby></a></li>
+                        <li onclick="startScroll('extra')"><a href="#">おまけの<ruby><rb>ゲームプログラミング</rb><rt>げーむぷろぐらみんぐ</rt></ruby></a></li>
                     </ul>
                 </div>
 
@@ -630,11 +630,11 @@
                                     <input type="radio" id="970" name="code" value="70" class="">
                                     <label for="970">70 WAIT 5:GOTO 20</label>
                                     <code style="display: none;">
-                                        5 'KAWAKUDARI
-                                        10 CLS:CLT:X=16
-                                        20 K=INKEY()
-                                        30 X=X+(K=29)-(K=28)
-                                        40 IF SCR(X,5) ?TICK():END
+                                        5 'PINPON GAME
+                                        10 CLS:X=6:A=1
+                                        20 LC 5,11:?"]"
+                                        30 LC 25,11:?"["
+                                        40 LC
                                         50 LC X,5:?"0"
                                         60 LC RND(31),23:?"*"
                                         70 WAIT 5:GOTO 20
@@ -644,12 +644,14 @@
                     </div>
 
                     <div data-phase="1st" class="l-pt-custom effect-fade">
-                        <div class="l-pt-custom-item">
-                            <div class="l-pt-custom-item-task">
-                                <ruby><rb>自分</rb><rt>じぶん</rt></ruby>の<ruby><rb>キャラ</rb><rt>きゃら</rt></ruby>をかえてみよう
-                            </div>
-                            <div class="l-pt-custom-item-solution">
-                                <p><ruby><rb>自分</rb><rt>じぶん</rt></ruby>の<ruby><rb>キャラ</rb><rt>きゃら</rt></ruby>は <code class="ichigojam">50</code> の <code class="ichigojam">"0"</code> をかえてみよう</p>
+                        <div class="l-pt-custom-item">  
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task">
+                                    <ruby><rb>自分</rb><rt>じぶん</rt></ruby>の<ruby><rb>キャラ</rb><rt>きゃら</rt></ruby>をかえてみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p><ruby><rb>自分</rb><rt>じぶん</rt></ruby>の<ruby><rb>キャラ</rb><rt>きゃら</rt></ruby>は <code class="ichigojam">50</code> の <code class="ichigojam">"0"</code> をかえてみよう</p>
+                                </div>
                             </div>
                         </div>
                         <div class="l-pt-custom-item">
@@ -875,6 +877,1103 @@
                         </div>
                     </div>
 
+
+                </section>
+
+                <section id="3rd">
+                    <div data-phase="3rd" class="l-pt-main">
+                        <div class="l-pt-main-title effect-fade">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>ドローンプログラミング</rb><rt>どろーんぷろぐらみんぐ</rt></ruby>
+                                </p>
+                            </ruby>
+                        </div>
+
+                        <div class="l-pt-main-capture effect-fade">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/tello-mixjuice.png" width="960" height="540" alt="ドローンをとばすのにつかうモノ">
+                            </div>
+                            <!-- <div class="l-pt-main-source">
+                                <a href="https://na-s.jp/camrobo.html" target="_blank" rel="noopener noreferrer">
+                                    <p>ナチュラルスタイルカムロボ部</p>
+                                    <p>https://na-s.jp/camrobo.html</p>
+                                </a>
+                            </div> -->
+                        </div>
+
+                        <div class="l-pt-main-contents effect-fade">
+
+                            <div class="l-pt-main-description">
+                                <p>
+                                    <ruby><rb>離陸</rb><rt>りりく</rt>と<ruby><rb>着陸</rb><rt>ちゃくりく</rt></ruby>
+                                </p>
+                            </div>
+                            <div class="l-pt-main-task">
+                                <div class="l-pt-main-description">
+                                    <p>
+                                        <!-- <ruby><rb>右</rb><rt>みぎ</rt>にまわって、</ruby><ruby><rb>止</rb><rt>と</rt></ruby>まる -->
+                                    </p>
+                                </div>
+                                <div class="l-pt-main-code">
+                                    <input type="radio" id="04-0110" name="code" value="" class="">
+                                    <label for="04-0110">10 ?"MJ APC TELLO-C3F821</label>
+                                    <input type="radio" id="04-0120" name="code" value="" class="">
+                                    <label for="04-0120">20 WAIT300</label>
+                                    <input type="radio" id="04-0130" name="code" value="" class="">
+                                    <label for="04-0130">30 C="MJ UDP 192.168.10.1 8889 "</label><br>
+                                    <input type="radio" id="04-0140" name="code" value="" class="">
+                                    <label for="04-0140">40 ?STR$(C);"command":WAIT120</label>
+                                    <input type="radio" id="04-0150" name="code" value="" class="">
+                                    <label for="04-0150">50 ?STR$(C);"takeoff":WAIT300</label>
+                                    <input type="radio" id="04-01200" name="code" value="" class="">
+                                    <label for="04-01200">200 ?STR$(C);"land":WAIT300</label>
+                                    <input type="radio" id="04-01999" name="code" value="" class="">
+                                    <label for="04-01999">SAVE0</label>
+                                    <code style="display: none;">
+                                        10 ?"MJ APC TELLO-C3F821
+                                        20 WAIT300
+                                        30 C="MJ UDP 192.168.10.1 8889 "
+                                        40 ?STR$(C);"command":WAIT120
+                                        50 ?STR$(C);"takeoff":WAIT300
+                                        200 ?STR$(C);"land":WAIT300
+                                        SAVE0
+                                    </code>
+                                </div>
+                                <div class="l-pt-main-onepoint">
+                                    <div>
+                                        <ruby><rb>アルファベット</rb><rt>あるふぁべっと</rt></ruby>の<ruby><rb>小文字</rb><rt>こもじ</rt></ruby>は<br>
+                                        <ruby><rb>Shiftキー</rb><rt>しふときー</rt></ruby>をおしながら
+                                    </div>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        <ruby><rb class="l-pt-ichigojam">F5</rb><rt>えふご</rt></ruby><ruby><rb>キー</rb><rt>きー</rt></ruby>をおす
+                                    </p>
+                                    <p>
+                                        <ruby><rb>エラー</rb><rt>えらー</rt></ruby>にならなければ<br>
+                                        <ruby><rb>IchigoDake</rb><rt>いちごだけ</rt></ruby>をぬいて<ruby><rb>ドローン</rb><rt>どろーん</rt></ruby><ruby><rb>発着所</rb><rt>はっちゃくじょ</rt></ruby>へ<span class="big">👍</span>
+                                    </p>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        IchigoDakeの<ruby><rb>ボタン</rb><rt>ぼたん</rt></ruby>をおしながら<ruby><rb>装着</rb><rt>そうちゃく</rt></ruby><span class="big">👉</span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-triangle-bottom"></div>
+                            <div class="l-pt-main-task">
+
+                                <div class="l-pt-main-description">
+                                    <p>
+                                        <ruby><rb>直</rb><rt>なお</rt></ruby>すときは、
+                                    </p>
+                                </div>
+                                <div class="l-pt-main-code">
+                                    <input type="radio" id="03-0210" name="code" value="" class="">
+                                    <label for="03-0210">LOAD0</label>
+                                    <code style="display: none;">
+                                        LOAD0
+                                    </code>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        <ruby><rb class="l-pt-ichigojam">Enter</rb><rt>えんたー</rt></ruby><ruby><rb>キー</rb><rt>きー</rt></ruby>をおす
+                                    </p>
+                                    <p>
+                                        <ruby><rb class="l-pt-ichigojam">LIST</rb><rt>りすと</rt></ruby>コマンド(F4)で<ruby><rb>プログラム</rb><rt>ぷろぐらむ</rt></ruby>が<ruby><rb>表示</rb><rt>ひょうじ</rt></ruby>されればOK<span class="big">👍</span>
+                                    </p>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        <ruby><rb>プログラム</rb><rt>ぷろぐらむ</rt></ruby>を<ruby><rb>修正</rb><rt>しゅうせい</rt></ruby>する
+                                    </p>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-code">
+                                    <input type="radio" id="03-0310" name="code" value="" class="">
+                                    <label for="03-0310">SAVE0</label>
+                                    <code style="display: none;">
+                                        LOAD0
+                                    </code>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        <ruby><rb>IchigoDake</rb><rt>いちごだけ</rt></ruby>をぬいて<ruby><rb>ドローン</rb><rt>どろーん</rt></ruby><ruby><rb>発着所</rb><rt>はっちゃくじょ</rt></ruby>へ<span class="big">👍</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="l-pt-main-capture effect-fade">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/tello-reference.png" width="960" height="540" alt="ドローンリファレンス">
+                            </div>
+                            <!-- <div class="l-pt-main-source">
+                                <a href="https://na-s.jp/camrobo.html" target="_blank" rel="noopener noreferrer">
+                                    <p>ナチュラルスタイルカムロボ部</p>
+                                    <p>https://na-s.jp/camrobo.html</p>
+                                </a>
+                            </div> -->
+                        </div>
+
+                        <div class="l-pt-main-contents effect-fade">
+
+                            <div class="l-pt-main-description">
+                                <p>
+                                    いろいろ<ruby><rb>試</rb><rt>ため</rt>してみよう！！
+                                </p>
+                                <p>
+                                    <ruby><rb>例</rb><rt>たと</rt>えば、</ruby><ruby><rb>飛</rb><rt>と</rt></ruby>んでから</ruby><ruby><rb>前</rb><rt>まえ</rt></ruby>に<ruby><rb>進</rb><rt>すす</rt></ruby>ませる
+                                </p>
+                            </div>
+                            <div class="l-pt-main-task">
+                                <div class="l-pt-main-description">
+                                    <p>
+                                        まずは、<ruby><rb class="l-pt-ichigojam">LOAD</rb><rt>ろーど</rt></ruby>する
+                                    </p>
+                                </div>
+                                <div class="l-pt-main-code">
+                                    <input type="radio" id="03-0410" name="code" value="" class="">
+                                    <label for="03-0410">LOAD0</label>
+                                    <code style="display: none;">
+                                        LOAD0
+                                    </code>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-description">
+                                    <p>
+                                        <span class="l-pt-ichigojam">60</span>を<ruby><rb>追加</rb><rt>ついか</rt>する
+                                    </p>
+                                </div>
+                                <div class="l-pt-main-code">
+                                    <input type="radio" id="04-0560" name="code" value="" class="">
+                                    <label for="04-0560">60 ?STR$(C);"forward 100":WAIT300</label>
+                                    <input type="radio" id="04-05999" name="code" value="" class="">
+                                    <label for="04-05999">SAVE0</label>
+                                    <code style="display: none;">
+                                        60 ?STR$(C);"forward 100":WAIT300
+                                        SAVE0
+                                    </code>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        <ruby><rb class="l-pt-ichigojam">F5</rb><rt>えふご</rt></ruby><ruby><rb>キー</rb><rt>きー</rt></ruby>をおす
+                                    </p>
+                                    <p>
+                                        <ruby><rb>エラー</rb><rt>えらー</rt></ruby>にならなければ<br>
+                                        <ruby><rb>IchigoDake</rb><rt>いちごだけ</rt></ruby>をぬいて<ruby><rb>ドローン</rb><rt>どろーん</rt></ruby><ruby><rb>発着所</rb><rt>はっちゃくじょ</rt></ruby>へ<span class="big">👍</span>
+                                    </p>
+                                </div>
+                                <div class="l-pt-triangle-bottom"></div>
+                                <div class="l-pt-main-operation">
+                                    <p>
+                                        IchigoDakeの<ruby><rb>ボタン</rb><rt>ぼたん</rt></ruby>をおしながら<ruby><rb>装着</rb><rt>そうちゃく</rt></ruby><span class="big">👉</span>
+                                    </p>
+                                </div>
+                            </div>
+
+                    </div>
+
+                </section>
+
+                <section id="extra">
+                    <div data-phase="extra" class="l-pt-main">
+                        <div class="l-pt-main-title effect-fade">
+                            <ruby>
+                                <p>
+                                    おまけの<ruby><rb>ゲームプログラミング</rb><rt>げーむぷろぐらみんぐ</rt></ruby>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-title effect-fade" data-title="かわくだり対戦">
+                            <ruby>
+                                <p>
+                                    <b>かわくだり<ruby><rb>対戦</rb><rt>たいせん</rt></ruby></b>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/kawakudari-vs.png" width="1074" height="814" alt="かわくだり対戦">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://ichigojam.github.io/print/ja/KAWAKUDARI.html" target="_blank" rel="noopener noreferrer">
+                                    <p>改造元の「かわくだりゲーム」 CC BY @taisukef</p>
+                                    <p>https://ichigojam.github.io/print/ja/KAWAKUDARI.html</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    かわくだり<ruby><rb>ゲーム</rb><rt>げーむ</rt></ruby>の<ruby><rb>対戦版</rb><rt>たいせんばん</rt></ruby><br>
+                                    <ruby><rb>一</rb><rt>ひと</rt></ruby>つの<ruby><rb>キーボード</rb><rt>きーぼーど</rt></ruby>を<ruby><rb>シェア</rb><rt>しぇあ</rt></ruby>し、どちらが<ruby><rb>長</rb><rt>なが</rt></ruby>く<ruby><rb>生</rb><rt>い</rt></ruby>きのこれるか！？<br>
+                                    <b>[プレイヤー１]</b>：Zキー、Cキー で<ruby><rb>左右</rb><rt>さゆう</rt></ruby>に<ruby><rb>移動</rb><rt>いどう</rt></ruby><br>
+                                    <b>[プレイヤー２]</b>：←キー、→キー で<ruby><rb>左右</rb><rt>さゆう</rt></ruby>に<ruby><rb>移動</rb><rt>いどう</rt></ruby>
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0110" name="code" value="" class="">
+                                <label for="05-0110">10 CLS:LET[10],10,0:LET[20],20,0</label>
+                                <input type="radio" id="05-0115" name="code" value="" class="">
+                                <label for="05-0115">15 A="A":B="B"</label>
+                                <input type="radio" id="05-0120" name="code" value="" class="">
+                                <label for="05-0120">20 LC [10],5:?STR$(A)</label>
+                                <input type="radio" id="05-0125" name="code" value="" class="">
+                                <label for="05-0125">25 LC [20],5:?STR$(B)</label>
+                                <input type="radio" id="05-0130" name="code" value="" class="">
+                                <label for="05-0130">30 LC RND(32),23:?"*"</label>
+                                <input type="radio" id="05-0140" name="code" value="" class="">
+                                <label for="05-0140">40 WAIT3</label>
+                                <input type="radio" id="05-0150" name="code" value="" class="">
+                                <label for="05-0150">50 K=INKEY()</label>
+                                <input type="radio" id="05-0160" name="code" value="" class="">
+                                <label for="05-0160">60 [10]=[10]-(K=90)+(K=67)</label>
+                                <input type="radio" id="05-0170" name="code" value="" class="">
+                                <label for="05-0170">70 [20]=[20]-(K=28)+(K=29)</label>
+                                <input type="radio" id="05-0180" name="code" value="" class="">
+                                <label for="05-0180">80 IF SCR([10],5)!=0 LC 0,0:?"WIN",STR$(B):END</label>
+                                <input type="radio" id="05-0190" name="code" value="" class="">
+                                <label for="05-0190">90 IF SCR([20],5)!=0 LC 0,0:?"WIN",STR$(A):END</label>
+                                <input type="radio" id="05-01000" name="code" value="" class="">
+                                <label for="05-01000">100 GOTO20</label>
+                                <code style="display: none;">
+                                    10 CLS:LET[10],10,0:LET[20],20,0
+                                    15 A="A":B="B"
+                                    20 LC [10],5:?STR$(A)
+                                    25 LC [20],5:?STR$(B)
+                                    30 LC RND(32),23:?"*"
+                                    40 WAIT3
+                                    50 K=INKEY()
+                                    60 [10]=[10]-(K=90)+(K=67)
+                                    70 [20]=[20]-(K=28)+(K=29)
+                                    80 IF SCR([10],5)!=0 LC 0,0:?"WIN",STR$(B):END
+                                    90 IF SCR([20],5)!=0 LC 0,0:?"WIN",STR$(A):END
+                                    100 GOTO20
+                                </code>
+                            </div>
+                        </div>
+                        <div class="l-pt-custom effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task2">
+                                    <ruby><rb>キャラクター</rb><rt>きゃらくたー</rt></ruby>を<ruby><rb>変更</rb><rt>へんこう</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">15 A="A":B="B"</code>　を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task2">
+                                    <ruby><rb>ゲームスピード</rb><rt>げーむすぴーど</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">40 WAIT3</code>　の<ruby><rb>数値</rb><rt>すうち</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+    
+
+                        <div class="l-pt-main-title effect-fade" data-title="ピンポンゲーム">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>ピンポンゲーム</rb><rt>ぴんぽんげーむ</rt></ruby>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/pinpon.png" width="1070" height="822" alt="ピンポンゲーム">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://na-s.jp/camrobo.html" target="_blank" rel="noopener noreferrer">
+                                    <p>Hana道場、中村正一氏のMessengerより</p>
+                                    <p>https://fukuno.jig.jp/app/IchigoJam/?fbclid=IwAR30eJ2m7EOzFJpYJQ__8hpJXNmQLjOjBogyOSpCZ3lXjgjw5CQaou0k0SA#5%20'PINPON%20GAME%0A10%20CLS%3AX%3D6%3AA%3D1%0A20%20LC%205%2C11%3A%3F%22%5D%22%0A30%20LC%2025%2C11%3A%3F%22%5B%22%0A40%20LC%20X%2C11%3A%3F%22%20O%20%22%0A50%20WAIT5%0A60%20IF%20INKEY()%20IF%20X%3D5ORX%3D23%20A%3D-A%20ELSE%20END%0A70%20X%3DX%2BA%0A80%20GOTO20%0A</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    ← →で<ruby><rb>ピンポン玉</rb><rt>ぴんぽんだま</rt></ruby>をはねかえそう！<br>
+                                    <ruby><rb>二人</rb><rt>ふたり</rt></ruby>でやるとおもしろいよ～～～
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0210" name="code" value="" class="">
+                                <label for="05-0210">10 CLS:X=6:A=1</label>
+                                <input type="radio" id="05-0220" name="code" value="" class="">
+                                <label for="05-0220">20 LC 5,11:?"]"</label>
+                                <input type="radio" id="05-0230" name="code" value="" class="">
+                                <label for="05-0230">30 LC 25,11:?"["</label>
+                                <input type="radio" id="05-0240" name="code" value="" class="">
+                                <label for="05-0240">40 LC X,11:?" O "</label>
+                                <input type="radio" id="05-0250" name="code" value="" class="">
+                                <label for="05-0250">50 WAIT5</label>
+                                <input type="radio" id="05-0260" name="code" value="" class="">
+                                <label for="05-0260">60 IF INKEY() IF X=5 OR X=23 A=-A ELSE END</label>
+                                <input type="radio" id="05-0270" name="code" value="" class="">
+                                <label for="05-0270">70 X=X+A</label>
+                                <input type="radio" id="05-0280" name="code" value="" class="">
+                                <label for="05-0280">80 GOTO20</label>
+                                <code style="display: none;">
+                                    10 CLS:X=6:A=1
+                                    20 LC 5,11:?"]"
+                                    30 LC 25,11:?"["
+                                    40 LC X,11:?" O "
+                                    50 WAIT5
+                                    60 IF INKEY() IF X=5 OR X=23 A=-A ELSE END
+                                    70 X=X+A
+                                    80 GOTO20
+                                </code>
+                            </div>
+                        </div>
+                        <div class="l-pt-custom effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>ボール</rb><rt>ぼーる</rt></ruby>を<ruby><rb>変更</rb><rt>へんこう</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">40 LC X,11:?" O "</code>　を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>ゲームスピード</rb><rt>げーむすぴーど</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">50 WAIT5</code>　の<ruby><rb>数値</rb><rt>すうち</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>回数</rb><rt>かいすう</rt></ruby>を<ruby><rb>表示</rb><rt>ひょうじ</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <ruby><rb>回数</rb><rt>かいすう</rt></ruby>をおぼえておく<ruby><rb>箱</rb><rt>はこ</rt></ruby>を<ruby><rb>用意</rb><rt>ようい</rt></ruby>
+                                        （<code class="ichigojam">15 S=0</code> を<ruby><rb>追加</rb><rt>ついか</rt></ruby>）
+                                    </p>
+                                    <p>
+                                        <code class="ichigojam">60</code> の<code class="ichigojam">A=-A</code> を<code class="ichigojam">A=-A:S=S+1</code>にする
+                                    </p>
+                                    <p>
+                                        <ruby><rb>回数</rb><rt>かいすう</rt></ruby>を<ruby><rb>表示</rb><rt>ひょうじ</rt></ruby>
+                                        （<code class="ichigojam">45 LC0,0:?"SCORE:",S</code> を<ruby><rb>追加</rb><rt>ついか</rt></ruby>）
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="キーボードをピアノに">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>キーボード</rb><rt>きーぼーど</rt></ruby>を<ruby><rb>ピアノ</rb><rt>ぴあの</rt></ruby>に
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="キーボードをピアノに">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/piano.png" width="960" height="540" alt="キーボードをピアノに">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://weekly.ascii.jp/elem/000/000/331/331154/" target="_blank" rel="noopener noreferrer">
+                                    <p>IchigoJamチップチューン!? PLAY文とMMLで音楽演奏：BASICプログラミング第3回</p>
+                                    <p>https://weekly.ascii.jp/elem/000/000/331/331154/</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="キーボードをピアノに">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    Zから<ruby><rb>右</rb><rt>みぎ</rt></ruby>に<ruby><rb>コンマ</rb><rt>こんま</rt></ruby>までの<ruby><rb>キー</rb><rt>きー</rt></ruby>をおしてみよう<br>
+                                    <ruby><rb>スピーカー</rb><rt>すぴーかー</rt></ruby>に（<ruby><rb>ブザー</rb><rt>ぶざー</rt></ruby>）をとりつけると、よく<ruby><rb>聞</rb><rt>き</rt></ruby>こえるよ
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0310" name="code" value="" class="">
+                                <label for="05-0310">10 K=INKEY()</label>
+                                <input type="radio" id="05-0320" name="code" value="" class="">
+                                <label for="05-0320">20 IF K=ASC("Z") PLAY"O4C"</label>
+                                <input type="radio" id="05-0330" name="code" value="" class="">
+                                <label for="05-0330">30 IF K=ASC("X") PLAY"O4D"</label>
+                                <input type="radio" id="05-0340" name="code" value="" class="">
+                                <label for="05-0340">40 IF K=ASC("C") PLAY"O4E"</label>
+                                <input type="radio" id="05-0350" name="code" value="" class="">
+                                <label for="05-0350">50 IF K=ASC("V") PLAY"O4F"</label>
+                                <input type="radio" id="05-0360" name="code" value="" class="">
+                                <label for="05-0360">60 IF K=ASC("B") PLAY"O4G"</label>
+                                <input type="radio" id="05-0370" name="code" value="" class="">
+                                <label for="05-0370">70 IF K=ASC("N") PLAY"O4A"</label>
+                                <input type="radio" id="05-0380" name="code" value="" class="">
+                                <label for="05-0380">80 IF K=ASC("M") PLAY"O4B"</label>
+                                <input type="radio" id="05-0390" name="code" value="" class="">
+                                <label for="05-0390">90 IF K=ASC(",") PLAY"O5C"</label>
+                                <input type="radio" id="05-03100" name="code" value="" class="">
+                                <label for="05-03100">100 GOTO10</label>
+                                <code style="display: none;">
+                                    10 K=INKEY()
+                                    20 IF K=ASC("Z") PLAY"O4C"
+                                    30 IF K=ASC("X") PLAY"O4D"
+                                    40 IF K=ASC("C") PLAY"O4E"
+                                    50 IF K=ASC("V") PLAY"O4F"
+                                    60 IF K=ASC("B") PLAY"O4G"
+                                    70 IF K=ASC("N") PLAY"O4A"
+                                    80 IF K=ASC("M") PLAY"O4B"
+                                    90 IF K=ASC(",") PLAY"O5C"
+                                    100 GOTO 10
+                                </code>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="打ち上げはなび">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>打</rb><rt>う</rt></ruby>ち<ruby><rb>上</rb><rt>あ</rt></ruby>げはなび
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="打ち上げはなび">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/hanabi.png" width="1080" height="826" alt="うちあげはなび">
+                            </div>
+                            <!-- <div class="l-pt-main-source">
+                                <a href="https://weekly.ascii.jp/elem/000/000/331/331154/" target="_blank" rel="noopener noreferrer">
+                                    <p>IchigoJamチップチューン!? PLAY文とMMLで音楽演奏：BASICプログラミング第3回</p>
+                                    <p>https://weekly.ascii.jp/elem/000/000/331/331154/</p>
+                                </a>
+                            </div> -->
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="打ち上げはなび">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    いろいろな、はなびを<ruby><rb>打</rb><rt>う</rt></ruby>ち<ruby><rb>上</rb><rt>あ</rt></ruby>げてみよう
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0410" name="code" value="" class="">
+                                <label for="05-0410">10 CLS:VIDEO1</label>
+                                <input type="radio" id="05-0420" name="code" value="" class="">
+                                <label for="05-0420">20 LC11,23:?"i"</label>
+                                <input type="radio" id="05-0430" name="code" value="" class="">
+                                <label for="05-0430">30 FOR X=0 TO 15</label>
+                                <input type="radio" id="05-0440" name="code" value="" class="">
+                                <label for="05-0440">40 BEEP5+X,9</label>
+                                <input type="radio" id="05-0450" name="code" value="" class="">
+                                <label for="05-0450">50 SCROLL0:WAIT10</label>
+                                <input type="radio" id="05-0460" name="code" value="" class="">
+                                <label for="05-0460">60 NEXT</label>
+                                <input type="radio" id="05-0470" name="code" value="" class="">
+                                <label for="05-0470">70 CLS:VIDEO7</label>
+                                <input type="radio" id="05-0480" name="code" value="" class="">
+                                <label for="05-0480">80 LC1,0:?"ǿ"</label>
+                                <input type="radio" id="05-0490" name="code" value="" class="">
+                                <label for="05-0490">90 BEEP40,30</label>
+                                <input type="radio" id="05-04100" name="code" value="" class="">
+                                <label for="05-04100">100 WAIT180:VIDEO1</label>
+                                <code style="display: none;">
+                                    10 CLS:VIDEO1
+                                    20 LC11,23:?"i"
+                                    30 FOR X=0 TO 15
+                                    40 BEEP5+X,9
+                                    50 SCROLL0:WAIT10
+                                    60 NEXT
+                                    70 CLS:VIDEO7
+                                    80 LC1,0:?"🍓"
+                                    90 BEEP40,30
+                                    100 WAIT180:VIDEO1
+                                </code>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="ブロック崩し（改良版）">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>ブロック</rb><rt>ぶろっく</rt></ruby><ruby><rb>崩</rb><rt>くず</rt></ruby>し（<ruby><rb>改良版</rb><rt>かいりょうばん</rt></ruby>）
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="ブロック崩し（改良版）">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/block-break.png" width="1076" height="826" alt="ブロック崩し改良版">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://15jamrecipe.jimdo.com/basic/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97-%E6%94%B9%E8%89%AF%E7%89%88/" target="_blank" rel="noopener noreferrer">
+                                    <p>イチゴジャムレシピ　ブロック崩し 改良版</p>
+                                    <p>https://15jamrecipe.jimdo.com/basic/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97-%E6%94%B9%E8%89%AF%E7%89%88/</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="ブロック崩し（改良版）">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    <ruby><rb>左右</rb><rt>さゆう</rt></ruby>のやじるし<ruby><rb>キー</rb><rt>きー</rt></ruby>で<ruby><rb>ボール</rb><rt>ぼーる</rt></ruby>をはじきかえそう
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-05020" name="code" value="" class="">
+                                <label for="05-05020">20 CLS:LET X,RND(15)*2+1</label>
+                                <input type="radio" id="05-05021" name="code" value="" class="">
+                                <label for="05-05021">21 LET Y,21:LET Z,15</label>
+                                <input type="radio" id="05-05025" name="code" value="" class="">
+                                <label for="05-05025">25 LET M,1:LET N,-1:LET S,0</label>
+                                <input type="radio" id="05-05026" name="code" value="" class="">
+                                <label for="05-05026">26 LET T,0:LET U,1</label>
+                                <input type="radio" id="05-05031" name="code" value="" class="">
+                                <label for="05-05031">31 LC 0,T:? CHR$(1);</label>
+                                <input type="radio" id="05-05032" name="code" value="" class="">
+                                <label for="05-05032">32 LC 31,T:? CHR$(1);</label>
+                                <input type="radio" id="05-05035" name="code" value="" class="">
+                                <label for="05-05035">35 LET T,T+1:IF T<>22 GOTO 31</label>
+                                <input type="radio" id="05-05041" name="code" value="" class="">
+                                <label for="05-05041">41 LET C,1:IF U&1 LET C,219</label>
+                                <input type="radio" id="05-05042" name="code" value="" class="">
+                                <label for="05-05042">42 LC U,0:? CHR$(C);</label>
+                                <input type="radio" id="05-05045" name="code" value="" class="">
+                                <label for="05-05045">45 LET U,U+1:IF U<>31 GOTO 41</label>
+                                <input type="radio" id="05-05050" name="code" value="" class="">
+                                <label for="05-05050">50 LC X,Y:? CHR$(232);</label>
+                                <input type="radio" id="05-05060" name="code" value="" class="">
+                                <label for="05-05060">60 LC Z-1,21</label>
+                                <input type="radio" id="05-05061" name="code" value="" class="">
+                                <label for="05-05061">61 ?CHR$(Z==1,2,2,2,2,2);</label>
+                                <input type="radio" id="05-05062" name="code" value="" class="">
+                                <label for="05-05062">62 ?CHR$(Z==26);</label>
+                                <input type="radio" id="05-05063" name="code" value="" class="">
+                                <label for="05-05063">63 WAIT 5</label>
+                                <input type="radio" id="05-05070" name="code" value="" class="">
+                                <label for="05-05070">70 IF VPEEK(X,Y-1)<>219 GOTO 75</label>
+                                <input type="radio" id="05-05071" name="code" value="" class="">
+                                <label for="05-05071">71 LET N,1:LET S,S+1</label>
+                                <input type="radio" id="05-05072" name="code" value="" class="">
+                                <label for="05-05072">72 LC X,Y-1:? CHR$(1);</label>
+                                <input type="radio" id="05-05073" name="code" value="" class="">
+                                <label for="05-05073">73 LC 0,23:? "SCORE ";S;</label>
+                                <input type="radio" id="05-05074" name="code" value="" class="">
+                                <label for="05-05074">74 IF S%17==0 LET U,1:GOTO 41</label>
+                                <input type="radio" id="05-05075" name="code" value="" class="">
+                                <label for="05-05075">75 IF Y==1 LET N,1</label>
+                                <input type="radio" id="05-05080" name="code" value="" class="">
+                                <label for="05-05080">80 IF X==1 LET M,1</label>
+                                <input type="radio" id="05-05090" name="code" value="" class="">
+                                <label for="05-05090">90 IF X==30 LET M,-1</label>
+                                <input type="radio" id="05-05110" name="code" value="" class="">
+                                <label for="05-05110">110 IF VPEEK(X,Y+1)==2 LET N,-1</label>
+                                <input type="radio" id="05-05200" name="code" value="" class="">
+                                <label for="05-05200">200 IF Y==22 LC 10,23:END</label>
+                                <input type="radio" id="05-05210" name="code" value="" class="">
+                                <label for="05-05210">210 210 LET K,INKEY()</label>
+                                <input type="radio" id="05-05220" name="code" value="" class="">
+                                <label for="05-05220">220 IF (K==28)*(Z>1) LET Z,Z-1</label>
+                                <input type="radio" id="05-05230" name="code" value="" class="">
+                                <label for="05-05230">230 IF (K==29)*(Z<26) LET Z,Z+1</label>
+                                <input type="radio" id="05-05231" name="code" value="" class="">
+                                <label for="05-05231">231 LC X,Y:? " ";</label>
+                                <input type="radio" id="05-05232" name="code" value="" class="">
+                                <label for="05-05232">232 LET X,X+M:LET Y,Y+N</label>
+                                <input type="radio" id="05-05240" name="code" value="" class="">
+                                <label for="05-05240">240 GOTO 50</label>
+                                <code style="display: none;">
+                                    20 CLS:LET X,RND(15)*2+1
+                                    21 LET Y,21:LET Z,15 
+                                    25 LET M,1:LET N,-1:LET S,0 
+                                    26 LET T,0:LET U,1 
+                                    31 LC 0,T:? CHR$(1); 
+                                    32 LC 31,T:? CHR$(1); 
+                                    35 LET T,T+1:IF T<>22 GOTO 31 
+                                    41 LET C,1:IF U&1 LET C,219 
+                                    42 LC U,0:? CHR$(C); 
+                                    45 LET U,U+1:IF U<>31 GOTO 41 
+                                    50 LC X,Y:? CHR$(232); 
+                                    60 LC Z-1,21 
+                                    61 ? CHR$(Z==1,2,2,2,2,2); 
+                                    62 ? CHR$(Z==26); 
+                                    63 WAIT 5 
+                                    70 IF VPEEK(X,Y-1)<>219 GOTO 75 
+                                    71 LET N,1:LET S,S+1 
+                                    72 LC X,Y-1:? CHR$(1); 
+                                    73 LC 0,23:? "SCORE ";S; 
+                                    74 IF S%17==0 LET U,1:GOTO 41 
+                                    75 IF Y==1 LET N,1 
+                                    80 IF X==1 LET M,1 
+                                    90 IF X==30 LET M,-1 
+                                    110 IF VPEEK(X,Y+1)==2 LET N,-1 
+                                    200 IF Y==22 LC 10,23:END 
+                                    210 LET K,INKEY() 
+                                    220 IF (K==28)*(Z>1) LET Z,Z-1 
+                                    230 IF (K==29)*(Z<26) LET Z,Z+1
+                                    231 LC X,Y:? " "; 
+                                    232 LET X,X+M:LET Y,Y+N 
+                                    240 GOTO 50
+                                </code>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section id="extra">
+                    <div data-phase="extra" class="l-pt-main">
+                        <div class="l-pt-main-title effect-fade">
+                            <ruby>
+                                <p>
+                                    おまけの<ruby><rb>ゲームプログラミング</rb><rt>げーむぷろぐらみんぐ</rt></ruby>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-title effect-fade" data-title="かわくだり対戦">
+                            <ruby>
+                                <p>
+                                    <b>かわくだり<ruby><rb>対戦</rb><rt>たいせん</rt></ruby></b>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/kawakudari-vs.png" width="1074" height="814" alt="かわくだり対戦">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://ichigojam.github.io/print/ja/KAWAKUDARI.html" target="_blank" rel="noopener noreferrer">
+                                    <p>改造元の「かわくだりゲーム」 CC BY @taisukef</p>
+                                    <p>https://ichigojam.github.io/print/ja/KAWAKUDARI.html</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    かわくだり<ruby><rb>ゲーム</rb><rt>げーむ</rt></ruby>の<ruby><rb>対戦版</rb><rt>たいせんばん</rt></ruby><br>
+                                    <ruby><rb>一</rb><rt>ひと</rt></ruby>つの<ruby><rb>キーボード</rb><rt>きーぼーど</rt></ruby>を<ruby><rb>シェア</rb><rt>しぇあ</rt></ruby>し、どちらが<ruby><rb>長</rb><rt>なが</rt></ruby>く<ruby><rb>生</rb><rt>い</rt></ruby>きのこれるか！？<br>
+                                    <b>[プレイヤー１]</b>：Zキー、Cキー で<ruby><rb>左右</rb><rt>さゆう</rt></ruby>に<ruby><rb>移動</rb><rt>いどう</rt></ruby><br>
+                                    <b>[プレイヤー２]</b>：←キー、→キー で<ruby><rb>左右</rb><rt>さゆう</rt></ruby>に<ruby><rb>移動</rb><rt>いどう</rt></ruby>
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0110" name="code" value="" class="">
+                                <label for="05-0110">10 CLS:LET[10],10,0:LET[20],20,0</label>
+                                <input type="radio" id="05-0115" name="code" value="" class="">
+                                <label for="05-0115">15 A="A":B="B"</label>
+                                <input type="radio" id="05-0120" name="code" value="" class="">
+                                <label for="05-0120">20 LC [10],5:?STR$(A)</label>
+                                <input type="radio" id="05-0125" name="code" value="" class="">
+                                <label for="05-0125">25 LC [20],5:?STR$(B)</label>
+                                <input type="radio" id="05-0130" name="code" value="" class="">
+                                <label for="05-0130">30 LC RND(32),23:?"*"</label>
+                                <input type="radio" id="05-0140" name="code" value="" class="">
+                                <label for="05-0140">40 WAIT3</label>
+                                <input type="radio" id="05-0150" name="code" value="" class="">
+                                <label for="05-0150">50 K=INKEY()</label>
+                                <input type="radio" id="05-0160" name="code" value="" class="">
+                                <label for="05-0160">60 [10]=[10]-(K=90)+(K=67)</label>
+                                <input type="radio" id="05-0170" name="code" value="" class="">
+                                <label for="05-0170">70 [20]=[20]-(K=28)+(K=29)</label>
+                                <input type="radio" id="05-0180" name="code" value="" class="">
+                                <label for="05-0180">80 IF SCR([10],5)!=0 LC 0,0:?"WIN",STR$(B):END</label>
+                                <input type="radio" id="05-0190" name="code" value="" class="">
+                                <label for="05-0190">90 IF SCR([20],5)!=0 LC 0,0:?"WIN",STR$(A):END</label>
+                                <input type="radio" id="05-01000" name="code" value="" class="">
+                                <label for="05-01000">100 GOTO20</label>
+                                <code style="display: none;">
+                                    10 CLS:LET[10],10,0:LET[20],20,0
+                                    15 A="A":B="B"
+                                    20 LC [10],5:?STR$(A)
+                                    25 LC [20],5:?STR$(B)
+                                    30 LC RND(32),23:?"*"
+                                    40 WAIT3
+                                    50 K=INKEY()
+                                    60 [10]=[10]-(K=90)+(K=67)
+                                    70 [20]=[20]-(K=28)+(K=29)
+                                    80 IF SCR([10],5)!=0 LC 0,0:?"WIN",STR$(B):END
+                                    90 IF SCR([20],5)!=0 LC 0,0:?"WIN",STR$(A):END
+                                    100 GOTO20
+                                </code>
+                            </div>
+                        </div>
+                        <div class="l-pt-custom effect-fade" data-title="かわくだり対戦">
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task2">
+                                    <ruby><rb>キャラクター</rb><rt>きゃらくたー</rt></ruby>を<ruby><rb>変更</rb><rt>へんこう</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">15 A="A":B="B"</code>　を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task2">
+                                    <ruby><rb>ゲームスピード</rb><rt>げーむすぴーど</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">40 WAIT3</code>　の<ruby><rb>数値</rb><rt>すうち</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+    
+
+                        <div class="l-pt-main-title effect-fade" data-title="ピンポンゲーム">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>ピンポンゲーム</rb><rt>ぴんぽんげーむ</rt></ruby>
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/pinpon.png" width="1070" height="822" alt="ピンポンゲーム">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://na-s.jp/camrobo.html" target="_blank" rel="noopener noreferrer">
+                                    <p>Hana道場、中村正一氏のMessengerより</p>
+                                    <p>https://fukuno.jig.jp/app/IchigoJam/?fbclid=IwAR30eJ2m7EOzFJpYJQ__8hpJXNmQLjOjBogyOSpCZ3lXjgjw5CQaou0k0SA#5%20'PINPON%20GAME%0A10%20CLS%3AX%3D6%3AA%3D1%0A20%20LC%205%2C11%3A%3F%22%5D%22%0A30%20LC%2025%2C11%3A%3F%22%5B%22%0A40%20LC%20X%2C11%3A%3F%22%20O%20%22%0A50%20WAIT5%0A60%20IF%20INKEY()%20IF%20X%3D5ORX%3D23%20A%3D-A%20ELSE%20END%0A70%20X%3DX%2BA%0A80%20GOTO20%0A</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    ← →で<ruby><rb>ピンポン玉</rb><rt>ぴんぽんだま</rt></ruby>をはねかえそう！<br>
+                                    <ruby><rb>二人</rb><rt>ふたり</rt></ruby>でやるとおもしろいよ～～～
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0210" name="code" value="" class="">
+                                <label for="05-0210">10 CLS:X=6:A=1</label>
+                                <input type="radio" id="05-0220" name="code" value="" class="">
+                                <label for="05-0220">20 LC 5,11:?"]"</label>
+                                <input type="radio" id="05-0230" name="code" value="" class="">
+                                <label for="05-0230">30 LC 25,11:?"["</label>
+                                <input type="radio" id="05-0240" name="code" value="" class="">
+                                <label for="05-0240">40 LC X,11:?" O "</label>
+                                <input type="radio" id="05-0250" name="code" value="" class="">
+                                <label for="05-0250">50 WAIT5</label>
+                                <input type="radio" id="05-0260" name="code" value="" class="">
+                                <label for="05-0260">60 IF INKEY() IF X=5 OR X=23 A=-A ELSE END</label>
+                                <input type="radio" id="05-0270" name="code" value="" class="">
+                                <label for="05-0270">70 X=X+A</label>
+                                <input type="radio" id="05-0280" name="code" value="" class="">
+                                <label for="05-0280">80 GOTO20</label>
+                                <code style="display: none;">
+                                    10 CLS:X=6:A=1
+                                    20 LC 5,11:?"]"
+                                    30 LC 25,11:?"["
+                                    40 LC X,11:?" O "
+                                    50 WAIT5
+                                    60 IF INKEY() IF X=5 OR X=23 A=-A ELSE END
+                                    70 X=X+A
+                                    80 GOTO20
+                                </code>
+                            </div>
+                        </div>
+                        <div class="l-pt-custom effect-fade" data-title="ピンポンゲーム">
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>ボール</rb><rt>ぼーる</rt></ruby>を<ruby><rb>変更</rb><rt>へんこう</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">40 LC X,11:?" O "</code>　を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>ゲームスピード</rb><rt>げーむすぴーど</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <code class="ichigojam">50 WAIT5</code>　の<ruby><rb>数値</rb><rt>すうち</rt></ruby>を<ruby><rb>変</rb><rt>か</rt></ruby>えてみよう
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="l-pt-custom-item">
+                                <div class="l-pt-custom-item-task task3">
+                                    <ruby><rb>回数</rb><rt>かいすう</rt></ruby>を<ruby><rb>表示</rb><rt>ひょうじ</rt></ruby>してみよう
+                                </div>
+                                <div class="l-pt-custom-item-solution">
+                                    <p>
+                                        <ruby><rb>回数</rb><rt>かいすう</rt></ruby>をおぼえておく<ruby><rb>箱</rb><rt>はこ</rt></ruby>を<ruby><rb>用意</rb><rt>ようい</rt></ruby>
+                                        （<code class="ichigojam">15 S=0</code> を<ruby><rb>追加</rb><rt>ついか</rt></ruby>）
+                                    </p>
+                                    <p>
+                                        <code class="ichigojam">60</code> の<code class="ichigojam">A=-A</code> を<code class="ichigojam">A=-A:S=S+1</code>にする
+                                    </p>
+                                    <p>
+                                        <ruby><rb>回数</rb><rt>かいすう</rt></ruby>を<ruby><rb>表示</rb><rt>ひょうじ</rt></ruby>
+                                        （<code class="ichigojam">45 LC0,0:?"SCORE:",S</code> を<ruby><rb>追加</rb><rt>ついか</rt></ruby>）
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="キーボードをピアノに">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>キーボード</rb><rt>きーぼーど</rt></ruby>を<ruby><rb>ピアノ</rb><rt>ぴあの</rt></ruby>に
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="キーボードをピアノに">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/piano.png" width="960" height="540" alt="キーボードをピアノに">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://weekly.ascii.jp/elem/000/000/331/331154/" target="_blank" rel="noopener noreferrer">
+                                    <p>IchigoJamチップチューン!? PLAY文とMMLで音楽演奏：BASICプログラミング第3回</p>
+                                    <p>https://weekly.ascii.jp/elem/000/000/331/331154/</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="キーボードをピアノに">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    Zから<ruby><rb>右</rb><rt>みぎ</rt></ruby>に<ruby><rb>コンマ</rb><rt>こんま</rt></ruby>までの<ruby><rb>キー</rb><rt>きー</rt></ruby>をおしてみよう<br>
+                                    <ruby><rb>スピーカー</rb><rt>すぴーかー</rt></ruby>に（<ruby><rb>ブザー</rb><rt>ぶざー</rt></ruby>）をとりつけると、よく<ruby><rb>聞</rb><rt>き</rt></ruby>こえるよ
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0310" name="code" value="" class="">
+                                <label for="05-0310">10 K=INKEY()</label>
+                                <input type="radio" id="05-0320" name="code" value="" class="">
+                                <label for="05-0320">20 IF K=ASC("Z") PLAY"O4C"</label>
+                                <input type="radio" id="05-0330" name="code" value="" class="">
+                                <label for="05-0330">30 IF K=ASC("X") PLAY"O4D"</label>
+                                <input type="radio" id="05-0340" name="code" value="" class="">
+                                <label for="05-0340">40 IF K=ASC("C") PLAY"O4E"</label>
+                                <input type="radio" id="05-0350" name="code" value="" class="">
+                                <label for="05-0350">50 IF K=ASC("V") PLAY"O4F"</label>
+                                <input type="radio" id="05-0360" name="code" value="" class="">
+                                <label for="05-0360">60 IF K=ASC("B") PLAY"O4G"</label>
+                                <input type="radio" id="05-0370" name="code" value="" class="">
+                                <label for="05-0370">70 IF K=ASC("N") PLAY"O4A"</label>
+                                <input type="radio" id="05-0380" name="code" value="" class="">
+                                <label for="05-0380">80 IF K=ASC("M") PLAY"O4B"</label>
+                                <input type="radio" id="05-0390" name="code" value="" class="">
+                                <label for="05-0390">90 IF K=ASC(",") PLAY"O5C"</label>
+                                <input type="radio" id="05-03100" name="code" value="" class="">
+                                <label for="05-03100">100 GOTO10</label>
+                                <code style="display: none;">
+                                    10 K=INKEY()
+                                    20 IF K=ASC("Z") PLAY"O4C"
+                                    30 IF K=ASC("X") PLAY"O4D"
+                                    40 IF K=ASC("C") PLAY"O4E"
+                                    50 IF K=ASC("V") PLAY"O4F"
+                                    60 IF K=ASC("B") PLAY"O4G"
+                                    70 IF K=ASC("N") PLAY"O4A"
+                                    80 IF K=ASC("M") PLAY"O4B"
+                                    90 IF K=ASC(",") PLAY"O5C"
+                                    100 GOTO 10
+                                </code>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="打ち上げはなび">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>打</rb><rt>う</rt></ruby>ち<ruby><rb>上</rb><rt>あ</rt></ruby>げはなび
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="打ち上げはなび">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/hanabi.png" width="1080" height="826" alt="うちあげはなび">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://weekly.ascii.jp/elem/000/000/331/331154/" target="_blank" rel="noopener noreferrer">
+                                    <p>IchigoJamチップチューン!? PLAY文とMMLで音楽演奏：BASICプログラミング第3回</p>
+                                    <p>https://weekly.ascii.jp/elem/000/000/331/331154/</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="打ち上げはなび">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    いろいろな、はなびを<ruby><rb>打</rb><rt>う</rt></ruby>ち<ruby><rb>上</rb><rt>あ</rt></ruby>げてみよう
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-0410" name="code" value="" class="">
+                                <label for="05-0410">10 CLS:VIDEO1</label>
+                                <input type="radio" id="05-0420" name="code" value="" class="">
+                                <label for="05-0420">20 LC11,23:?"i"</label>
+                                <input type="radio" id="05-0430" name="code" value="" class="">
+                                <label for="05-0430">30 FOR X=0 TO 15</label>
+                                <input type="radio" id="05-0440" name="code" value="" class="">
+                                <label for="05-0440">40 BEEP5+X,9</label>
+                                <input type="radio" id="05-0450" name="code" value="" class="">
+                                <label for="05-0450">50 SCROLL0:WAIT10</label>
+                                <input type="radio" id="05-0460" name="code" value="" class="">
+                                <label for="05-0460">60 NEXT</label>
+                                <input type="radio" id="05-0470" name="code" value="" class="">
+                                <label for="05-0470">70 CLS:VIDEO7</label>
+                                <input type="radio" id="05-0480" name="code" value="" class="">
+                                <label for="05-0480">80 LC1,0:?"ǿ"</label>
+                                <input type="radio" id="05-0490" name="code" value="" class="">
+                                <label for="05-0490">90 BEEP40,30</label>
+                                <input type="radio" id="05-04100" name="code" value="" class="">
+                                <label for="05-04100">100 WAIT180:VIDEO1</label>
+                                <code style="display: none;">
+                                    10 CLS:VIDEO1
+                                    20 LC11,23:?"i"
+                                    30 FOR X=0 TO 15
+                                    40 BEEP5+X,9
+                                    50 SCROLL0:WAIT10
+                                    60 NEXT
+                                    70 CLS:VIDEO7
+                                    80 LC1,0:?"🍓"
+                                    90 BEEP40,30
+                                    100 WAIT180:VIDEO1
+                                </code>
+                            </div>
+                        </div>
+
+
+                        <div class="l-pt-main-title effect-fade" data-title="ブロック崩し（改良版）">
+                            <ruby>
+                                <p>
+                                    <ruby><rb>ブロック</rb><rt>ぶろっく</rt></ruby><ruby><rb>崩</rb><rt>くず</rt></ruby>し（<ruby><rb>改良版</rb><rt>かいりょうばん</rt></ruby>）
+                                </p>
+                            </ruby>
+                        </div>
+                        <div class="l-pt-main-capture effect-fade" data-title="ブロック崩し（改良版）">
+                            <div class="l-pt-main-image">
+                                <img src="../assets/img/capture/block-break.png" width="1076" height="826" alt="ブロック崩し改良版">
+                            </div>
+                            <div class="l-pt-main-source">
+                                <a href="https://15jamrecipe.jimdo.com/basic/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97-%E6%94%B9%E8%89%AF%E7%89%88/" target="_blank" rel="noopener noreferrer">
+                                    <p>イチゴジャムレシピ　ブロック崩し 改良版</p>
+                                    <p>https://15jamrecipe.jimdo.com/basic/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E5%B4%A9%E3%81%97-%E6%94%B9%E8%89%AF%E7%89%88/</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="l-pt-main-contents effect-fade" data-title="ブロック崩し（改良版）">
+                            <div class="l-pt-main-description">
+                                <p>
+                                    <ruby><rb>左右</rb><rt>さゆう</rt></ruby>のやじるし<ruby><rb>キー</rb><rt>きー</rt></ruby>で<ruby><rb>ボール</rb><rt>ぼーる</rt></ruby>をはじきかえそう
+                                </p>
+                            </div>
+                            <div class="l-pt-main-code">
+                                <input type="radio" id="05-05020" name="code" value="" class="">
+                                <label for="05-05020">20 CLS:LET X,RND(15)*2+1</label>
+                                <input type="radio" id="05-05021" name="code" value="" class="">
+                                <label for="05-05021">21 LET Y,21:LET Z,15</label>
+                                <input type="radio" id="05-05025" name="code" value="" class="">
+                                <label for="05-05025">25 LET M,1:LET N,-1:LET S,0</label>
+                                <input type="radio" id="05-05026" name="code" value="" class="">
+                                <label for="05-05026">26 LET T,0:LET U,1</label>
+                                <input type="radio" id="05-05031" name="code" value="" class="">
+                                <label for="05-05031">31 LC 0,T:? CHR$(1);</label>
+                                <input type="radio" id="05-05032" name="code" value="" class="">
+                                <label for="05-05032">32 LC 31,T:? CHR$(1);</label>
+                                <input type="radio" id="05-05035" name="code" value="" class="">
+                                <label for="05-05035">35 LET T,T+1:IF T<>22 GOTO 31</label>
+                                <input type="radio" id="05-05041" name="code" value="" class="">
+                                <label for="05-05041">41 LET C,1:IF U&1 LET C,219</label>
+                                <input type="radio" id="05-05042" name="code" value="" class="">
+                                <label for="05-05042">42 LC U,0:? CHR$(C);</label>
+                                <input type="radio" id="05-05045" name="code" value="" class="">
+                                <label for="05-05045">45 LET U,U+1:IF U<>31 GOTO 41</label>
+                                <input type="radio" id="05-05050" name="code" value="" class="">
+                                <label for="05-05050">50 LC X,Y:? CHR$(232);</label>
+                                <input type="radio" id="05-05060" name="code" value="" class="">
+                                <label for="05-05060">60 LC Z-1,21</label>
+                                <input type="radio" id="05-05061" name="code" value="" class="">
+                                <label for="05-05061">61 ?CHR$(Z==1,2,2,2,2,2);</label>
+                                <input type="radio" id="05-05062" name="code" value="" class="">
+                                <label for="05-05062">62 ?CHR$(Z==26);</label>
+                                <input type="radio" id="05-05063" name="code" value="" class="">
+                                <label for="05-05063">63 WAIT 5</label>
+                                <input type="radio" id="05-05070" name="code" value="" class="">
+                                <label for="05-05070">70 IF VPEEK(X,Y-1)<>219 GOTO 75</label>
+                                <input type="radio" id="05-05071" name="code" value="" class="">
+                                <label for="05-05071">71 LET N,1:LET S,S+1</label>
+                                <input type="radio" id="05-05072" name="code" value="" class="">
+                                <label for="05-05072">72 LC X,Y-1:? CHR$(1);</label>
+                                <input type="radio" id="05-05073" name="code" value="" class="">
+                                <label for="05-05073">73 LC 0,23:? "SCORE ";S;</label>
+                                <input type="radio" id="05-05074" name="code" value="" class="">
+                                <label for="05-05074">74 IF S%17==0 LET U,1:GOTO 41</label>
+                                <input type="radio" id="05-05075" name="code" value="" class="">
+                                <label for="05-05075">75 IF Y==1 LET N,1</label>
+                                <input type="radio" id="05-05080" name="code" value="" class="">
+                                <label for="05-05080">80 IF X==1 LET M,1</label>
+                                <input type="radio" id="05-05090" name="code" value="" class="">
+                                <label for="05-05090">90 IF X==30 LET M,-1</label>
+                                <input type="radio" id="05-05110" name="code" value="" class="">
+                                <label for="05-05110">110 IF VPEEK(X,Y+1)==2 LET N,-1</label>
+                                <input type="radio" id="05-05200" name="code" value="" class="">
+                                <label for="05-05200">200 IF Y==22 LC 10,23:END</label>
+                                <input type="radio" id="05-05210" name="code" value="" class="">
+                                <label for="05-05210">210 210 LET K,INKEY()</label>
+                                <input type="radio" id="05-05220" name="code" value="" class="">
+                                <label for="05-05220">220 IF (K==28)*(Z>1) LET Z,Z-1</label>
+                                <input type="radio" id="05-05230" name="code" value="" class="">
+                                <label for="05-05230">230 IF (K==29)*(Z<26) LET Z,Z+1</label>
+                                <input type="radio" id="05-05231" name="code" value="" class="">
+                                <label for="05-05231">231 LC X,Y:? " ";</label>
+                                <input type="radio" id="05-05232" name="code" value="" class="">
+                                <label for="05-05232">232 LET X,X+M:LET Y,Y+N</label>
+                                <input type="radio" id="05-05240" name="code" value="" class="">
+                                <label for="05-05240">240 GOTO 50</label>
+                                <code style="display: none;">
+                                    20 CLS:LET X,RND(15)*2+1
+                                    21 LET Y,21:LET Z,15 
+                                    25 LET M,1:LET N,-1:LET S,0 
+                                    26 LET T,0:LET U,1 
+                                    31 LC 0,T:? CHR$(1); 
+                                    32 LC 31,T:? CHR$(1); 
+                                    35 LET T,T+1:IF T<>22 GOTO 31 
+                                    41 LET C,1:IF U&1 LET C,219 
+                                    42 LC U,0:? CHR$(C); 
+                                    45 LET U,U+1:IF U<>31 GOTO 41 
+                                    50 LC X,Y:? CHR$(232); 
+                                    60 LC Z-1,21 
+                                    61 ? CHR$(Z==1,2,2,2,2,2); 
+                                    62 ? CHR$(Z==26); 
+                                    63 WAIT 5 
+                                    70 IF VPEEK(X,Y-1)<>219 GOTO 75 
+                                    71 LET N,1:LET S,S+1 
+                                    72 LC X,Y-1:? CHR$(1); 
+                                    73 LC 0,23:? "SCORE ";S; 
+                                    74 IF S%17==0 LET U,1:GOTO 41 
+                                    75 IF Y==1 LET N,1 
+                                    80 IF X==1 LET M,1 
+                                    90 IF X==30 LET M,-1 
+                                    110 IF VPEEK(X,Y+1)==2 LET N,-1 
+                                    200 IF Y==22 LC 10,23:END 
+                                    210 LET K,INKEY() 
+                                    220 IF (K==28)*(Z>1) LET Z,Z-1 
+                                    230 IF (K==29)*(Z<26) LET Z,Z+1
+                                    231 LC X,Y:? " "; 
+                                    232 LET X,X+M:LET Y,Y+N 
+                                    240 GOTO 50
+                                </code>
+                            </div>
+                        </div>
+
+                    </div>
 
                 </section>
 

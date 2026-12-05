@@ -48,7 +48,7 @@ html {
 body {
   line-height: 1;
   overflow-x: hidden;
-  counter-reset: taskno taskno2;
+  counter-reset: taskno taskno2 taskno3 taskno4 taskno5 taskno6 taskno7;
 }
 
 ol, ul {
@@ -275,6 +275,9 @@ EFFECT
 .opacity09 {
   opacity:0.9;
 }
+.hide {
+  display: none;
+}
 
 
 .topBtn {
@@ -478,6 +481,11 @@ index.html
   font-size: 1.5rem;
 }
 
+.l-pt-print {
+  width: 14%;
+  margin-left: 2%;
+  margin-top: 2%;
+}
 .l-pt-ichigojamweb {
   width: 14%;
   margin-right: 2%;
@@ -586,6 +594,7 @@ index.html
 .l-pt-main-source a {
   color: #000;
   text-decoration: none;
+  word-wrap: break-word;
 }
 .l-pt-main-source .annotation {
   font-size: 1.2rem;
@@ -776,6 +785,23 @@ ul.l-pt-main-homework li div.item {
   /* background-color: bisque; */
 }
 
+.l-pt-custom-description {
+  width: 100%;
+  height: auto;
+  padding-bottom: 1em;
+
+  /* background-color: blueviolet; */
+}
+@media (min-width: 1280px) {
+  .l-pt-custom-description {
+    padding-bottom: 1em;
+  }
+}
+.l-pt-custom-item:hover {
+  cursor: pointer;
+}
+
+
 .l-pt-custom-item {
   width: 100%;
   height: auto;
@@ -787,6 +813,9 @@ ul.l-pt-main-homework li div.item {
   .l-pt-custom-item {
     margin-bottom: 13px;
   }
+}
+.l-pt-custom-item:hover {
+  cursor: pointer;
 }
 
 .l-pt-custom-item-task {
@@ -823,6 +852,31 @@ ul.l-pt-main-homework li div.item {
 .l-pt-custom-item-task.task2:before {
   counter-increment: taskno2;
   content: counter(taskno2) ". ";
+  font-size: 2.8rem;
+}
+.l-pt-custom-item-task.task3:before {
+  counter-increment: taskno3;
+  content: counter(taskno3) ". ";
+  font-size: 2.8rem;
+}
+.l-pt-custom-item-task.task4:before {
+  counter-increment: taskno4;
+  content: counter(taskno4) ". ";
+  font-size: 2.8rem;
+}
+.l-pt-custom-item-task.task5:before {
+  counter-increment: taskno5;
+  content: counter(taskno5) ". ";
+  font-size: 2.8rem;
+}
+.l-pt-custom-item-task.task6:before {
+  counter-increment: taskno6;
+  content: counter(taskno6) ". ";
+  font-size: 2.8rem;
+}
+.l-pt-custom-item-task.task7:before {
+  counter-increment: taskno6;
+  content: counter(taskno7) ". ";
   font-size: 2.8rem;
 }
 
@@ -936,4 +990,22 @@ span.big {
   font-size: 3.8rem;
   padding-left: 1%;
   padding-right: 1%;
+}
+
+.l-survay-main {
+  width: 100%;
+  text-align: center;
+}
+.survay {
+  width: 30%;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 2.4rem;
+  letter-spacing: 0.1rem;
+}
+@media (max-width: 600px) {
+  .survay {
+    font-size: 2.8rem;
+    width: 60%;
+  }
 }
