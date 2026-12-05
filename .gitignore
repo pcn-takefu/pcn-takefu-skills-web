@@ -1,0 +1,3 @@
+.DS_Store
+# 100MBを超える動画はGitHubに置けないため除外
+web/events/vr/*.mp4
